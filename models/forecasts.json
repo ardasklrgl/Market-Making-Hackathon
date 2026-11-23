@@ -1,0 +1,1738 @@
+{
+  "1": {
+    "stock": 1,
+    "model": "linear_4_clues",
+    "training_rows": 20000,
+    "prediction": 134.7060338663642,
+    "primary_validation_slice": "random_holdout",
+    "validation": {
+      "random_holdout": {
+        "n": 4000,
+        "mae": 2.3847968455997535,
+        "rmse": 3.002604395707787,
+        "bias_actual_minus_predicted": 0.023064949903560557
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 129.7357648089199,
+      "p10": 130.79940421342383,
+      "p50": 134.7816782850174,
+      "p90": 138.56523095318482,
+      "p95": 139.63854019985143
+    },
+    "p05_p95_proxy_coverage": 0.88,
+    "coverage_slice": "random_holdout",
+    "diagnostics": {
+      "outside_training_range": [],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {}
+    },
+    "candidates": {
+      "linear_4_clues": {
+        "prediction": 134.7060338663642,
+        "validation": {
+          "random_holdout": {
+            "n": 4000,
+            "mae": 2.3847968455997535,
+            "rmse": 3.002604395707787,
+            "bias_actual_minus_predicted": 0.023064949903560557
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 16000,
+            "n": 4000,
+            "mae": 2.3847968455997535,
+            "rmse": 3.002604395707787,
+            "bias_actual_minus_predicted": 0.023064949903560557
+          }
+        ]
+      },
+      "starter_linear_6_clues": {
+        "prediction": 134.69940569002634,
+        "validation": {
+          "random_holdout": {
+            "n": 4000,
+            "mae": 2.3847008290289406,
+            "rmse": 3.002546189004079,
+            "bias_actual_minus_predicted": 0.023259826508881733
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 16000,
+            "n": 4000,
+            "mae": 2.3847008290289406,
+            "rmse": 3.002546189004079,
+            "bias_actual_minus_predicted": 0.023259826508881733
+          }
+        ]
+      }
+    },
+    "notes": "Simple linear signal. The starter notebook's six-clue linear model is the comparison."
+  },
+  "2": {
+    "stock": 2,
+    "model": "block_factors_with_4_deviations",
+    "training_rows": 140,
+    "prediction": 94.81978940874848,
+    "primary_validation_slice": "large_block_deviations",
+    "validation": {
+      "five_fold": {
+        "n": 140,
+        "mae": 4.10124037561554,
+        "rmse": 5.3568797399929196,
+        "bias_actual_minus_predicted": -0.07913934859903726
+      },
+      "large_block_deviations": {
+        "n": 28,
+        "mae": 4.558869388983987,
+        "rmse": 6.0221873563153165,
+        "bias_actual_minus_predicted": -0.21851209117172132
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 86.60739210205125,
+      "p10": 89.24461821925347,
+      "p50": 94.10264891099906,
+      "p90": 103.66680590291722,
+      "p95": 104.31944507874204
+    },
+    "p05_p95_proxy_coverage": null,
+    "coverage_slice": "large_block_deviations",
+    "diagnostics": {
+      "outside_training_range": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48",
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x53",
+        "x54",
+        "x55",
+        "x56",
+        "x57",
+        "x58",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64",
+        "x65",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x70",
+        "x71",
+        "x72",
+        "x73",
+        "x74",
+        "x75",
+        "x76",
+        "x77",
+        "x78",
+        "x79",
+        "x80",
+        "x81",
+        "x82",
+        "x83",
+        "x84",
+        "x85",
+        "x86",
+        "x87",
+        "x88",
+        "x89",
+        "x90",
+        "x91",
+        "x92",
+        "x93",
+        "x94",
+        "x95",
+        "x96",
+        "x97",
+        "x98",
+        "x99",
+        "x100"
+      ],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {},
+      "block_deviation_norm": {
+        "train_max": 7.188600948724306,
+        "test": 32.44719149248514
+      }
+    },
+    "candidates": {
+      "block_factors_with_4_deviations": {
+        "prediction": 94.81978940874848,
+        "validation": {
+          "five_fold": {
+            "n": 140,
+            "mae": 4.10124037561554,
+            "rmse": 5.3568797399929196,
+            "bias_actual_minus_predicted": -0.07913934859903726
+          },
+          "large_block_deviations": {
+            "n": 28,
+            "mae": 4.558869388983987,
+            "rmse": 6.0221873563153165,
+            "bias_actual_minus_predicted": -0.21851209117172132
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 2.471178331339646,
+            "rmse": 3.385778425878593,
+            "bias_actual_minus_predicted": -0.9522981269745784,
+            "competition_row_prediction": 98.83520396690633
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.135124201491959,
+            "rmse": 5.038975632410271,
+            "bias_actual_minus_predicted": -1.6045239310787116,
+            "competition_row_prediction": 101.91423139481788
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 5.421679717005939,
+            "rmse": 6.388972655151394,
+            "bias_actual_minus_predicted": 1.154895169845182,
+            "competition_row_prediction": 88.8410396976115
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.785995497032865,
+            "rmse": 6.502887974047812,
+            "bias_actual_minus_predicted": -0.00766477956661582,
+            "competition_row_prediction": 87.27107695060381
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 3.6922241312072925,
+            "rmse": 4.849691555065715,
+            "bias_actual_minus_predicted": 1.0138949247795375,
+            "competition_row_prediction": 97.90895339639674
+          },
+          {
+            "slice": "large_block_deviations",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.558869388983987,
+            "rmse": 6.0221873563153165,
+            "bias_actual_minus_predicted": -0.21851209117172132,
+            "competition_row_prediction": 91.34442276846106
+          }
+        ]
+      },
+      "sparse_lasso": {
+        "prediction": 89.14314709418464,
+        "validation": {
+          "five_fold": {
+            "n": 140,
+            "mae": 4.101665841886378,
+            "rmse": 5.121193878992692,
+            "bias_actual_minus_predicted": -0.16084255547894888
+          },
+          "large_block_deviations": {
+            "n": 28,
+            "mae": 4.117016545144467,
+            "rmse": 5.5478093096023935,
+            "bias_actual_minus_predicted": 0.42815504206609994
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 2.9280968524715982,
+            "rmse": 3.6774291370045953,
+            "bias_actual_minus_predicted": -1.0909932987100996,
+            "competition_row_prediction": 92.34925959080088
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 3.9630142527853445,
+            "rmse": 4.686877432719144,
+            "bias_actual_minus_predicted": -1.4270811922978588,
+            "competition_row_prediction": 96.79555754257133
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.618146438253707,
+            "rmse": 5.604417075163561,
+            "bias_actual_minus_predicted": 1.3867071390670929,
+            "competition_row_prediction": 89.97870490031937
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.915996745381556,
+            "rmse": 6.347463702863096,
+            "bias_actual_minus_predicted": 0.25786160380622064,
+            "competition_row_prediction": 69.20770233364763
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.083074920539688,
+            "rmse": 4.8931628209767695,
+            "bias_actual_minus_predicted": 0.06929297073990069,
+            "competition_row_prediction": 95.41859701183401
+          },
+          {
+            "slice": "large_block_deviations",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.117016545144467,
+            "rmse": 5.5478093096023935,
+            "bias_actual_minus_predicted": 0.42815504206609994,
+            "competition_row_prediction": 84.81073978950774
+          }
+        ]
+      },
+      "ridge": {
+        "prediction": 82.96753319502606,
+        "validation": {
+          "five_fold": {
+            "n": 140,
+            "mae": 5.2726707376834065,
+            "rmse": 6.43012170833984,
+            "bias_actual_minus_predicted": -0.3321900521602016
+          },
+          "large_block_deviations": {
+            "n": 28,
+            "mae": 7.120267791126457,
+            "rmse": 8.50139229715243,
+            "bias_actual_minus_predicted": 1.2324048605370928
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 5.581345275362049,
+            "rmse": 6.673490611817516,
+            "bias_actual_minus_predicted": -3.352783755142751,
+            "competition_row_prediction": 82.78630824738407
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 5.542357199672398,
+            "rmse": 6.610901201337154,
+            "bias_actual_minus_predicted": -1.5122308012231869,
+            "competition_row_prediction": 90.94940740440185
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 4.990468511214603,
+            "rmse": 6.12434352970994,
+            "bias_actual_minus_predicted": 2.375032362068672,
+            "competition_row_prediction": 87.38303472891425
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 6.319865500707487,
+            "rmse": 7.626677837824672,
+            "bias_actual_minus_predicted": 1.0885959908568275,
+            "competition_row_prediction": 84.32785034044255
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 3.9293172014604925,
+            "rmse": 4.776927440164098,
+            "bias_actual_minus_predicted": -0.25956405736056987,
+            "competition_row_prediction": 92.68935484420913
+          },
+          {
+            "slice": "large_block_deviations",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 7.120267791126457,
+            "rmse": 8.50139229715243,
+            "bias_actual_minus_predicted": 1.2324048605370928,
+            "competition_row_prediction": 85.40523841430402
+          }
+        ]
+      },
+      "pca_10": {
+        "prediction": 74.84698643664633,
+        "validation": {
+          "five_fold": {
+            "n": 140,
+            "mae": 6.886072035990769,
+            "rmse": 8.811934593612976,
+            "bias_actual_minus_predicted": -0.10078650009293995
+          },
+          "large_block_deviations": {
+            "n": 28,
+            "mae": 7.587136052748336,
+            "rmse": 9.862061544119204,
+            "bias_actual_minus_predicted": 0.4458667357988474
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 6.132285105660212,
+            "rmse": 8.071556573862072,
+            "bias_actual_minus_predicted": -3.7725785882091403,
+            "competition_row_prediction": 77.72416802410943
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 7.739750164306302,
+            "rmse": 9.648485820379921,
+            "bias_actual_minus_predicted": -2.224359769012208,
+            "competition_row_prediction": 72.55824929632037
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 6.858929258951357,
+            "rmse": 8.905700700680566,
+            "bias_actual_minus_predicted": 3.8977430563593067,
+            "competition_row_prediction": 72.280043832774
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 7.663110297892477,
+            "rmse": 9.594603323824892,
+            "bias_actual_minus_predicted": 3.0177632051835652,
+            "competition_row_prediction": 75.36868907239298
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 6.036285353143496,
+            "rmse": 7.657658542125202,
+            "bias_actual_minus_predicted": -1.4225004047862224,
+            "competition_row_prediction": 75.87154672324513
+          },
+          {
+            "slice": "large_block_deviations",
+            "train_rows": 112,
+            "n": 28,
+            "mae": 7.587136052748336,
+            "rmse": 9.862061544119204,
+            "bias_actual_minus_predicted": 0.4458667357988474,
+            "competition_row_prediction": 73.67906375956164
+          }
+        ]
+      }
+    },
+    "notes": "Only 140 rows. The test row's within-block deviations are much larger than training. Validation on the most extreme available rows is a proxy. The stress range also reflects ridge, sparse regression, and PCA forecasts.",
+    "structural_stress_scenarios": {
+      "low": 66.6345891299491,
+      "high": 104.31944507874204
+    }
+  },
+  "3": {
+    "stock": 3,
+    "model": "targeted_quartic",
+    "training_rows": 40000,
+    "prediction": 292.0053084958398,
+    "primary_validation_slice": "upper_x8_tail",
+    "validation": {
+      "upper_x8_tail": {
+        "n": 4004,
+        "mae": 2.379752165305665,
+        "rmse": 2.993807012060313,
+        "bias_actual_minus_predicted": 0.036676988353350246
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 287.1902831360193,
+      "p10": 288.2506769302403,
+      "p50": 292.0164921251904,
+      "p90": 295.88643088074144,
+      "p95": 296.89174161809245
+    },
+    "p05_p95_proxy_coverage": 0.9015984015984015,
+    "coverage_slice": "upper_x8_tail",
+    "diagnostics": {
+      "outside_training_range": [
+        "x8"
+      ],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {}
+    },
+    "candidates": {
+      "targeted_quartic": {
+        "prediction": 292.0053084958398,
+        "validation": {
+          "upper_x8_tail": {
+            "n": 4004,
+            "mae": 2.379752165305665,
+            "rmse": 2.993807012060313,
+            "bias_actual_minus_predicted": 0.036676988353350246
+          }
+        },
+        "folds": [
+          {
+            "slice": "upper_x8_tail",
+            "train_rows": 35996,
+            "n": 4004,
+            "mae": 2.379752165305665,
+            "rmse": 2.993807012060313,
+            "bias_actual_minus_predicted": 0.036676988353350246
+          }
+        ]
+      },
+      "targeted_cubic": {
+        "prediction": 291.92909391082503,
+        "validation": {
+          "upper_x8_tail": {
+            "n": 4004,
+            "mae": 2.4287133818176194,
+            "rmse": 3.060830929235195,
+            "bias_actual_minus_predicted": 0.042618406990823816
+          }
+        },
+        "folds": [
+          {
+            "slice": "upper_x8_tail",
+            "train_rows": 35996,
+            "n": 4004,
+            "mae": 2.4287133818176194,
+            "rmse": 3.060830929235195,
+            "bias_actual_minus_predicted": 0.042618406990823816
+          }
+        ]
+      },
+      "all_feature_linear": {
+        "prediction": 287.85985253869967,
+        "validation": {
+          "upper_x8_tail": {
+            "n": 4004,
+            "mae": 4.432835462063002,
+            "rmse": 5.693847389923999,
+            "bias_actual_minus_predicted": 0.047178539365059696
+          }
+        },
+        "folds": [
+          {
+            "slice": "upper_x8_tail",
+            "train_rows": 35996,
+            "n": 4004,
+            "mae": 4.432835462063002,
+            "rmse": 5.693847389923999,
+            "bias_actual_minus_predicted": 0.047178539365059696
+          }
+        ]
+      }
+    },
+    "notes": "The quartic models x1/x2 jointly and x3 quadratically. x8 is far beyond the observed range and is excluded because the training data showed little evidence of a price effect."
+  },
+  "4": {
+    "stock": 4,
+    "model": "variance_weighted_missing_proxy",
+    "training_rows": 30000,
+    "prediction": 69.02249771779869,
+    "primary_validation_slice": "small_absolute_x5",
+    "validation": {
+      "random_holdout": {
+        "n": 6000,
+        "mae": 4.490076983351428,
+        "rmse": 7.1066234516251745,
+        "bias_actual_minus_predicted": 0.04201472421001821
+      },
+      "small_absolute_x5": {
+        "n": 713,
+        "mae": 0.4771174956350428,
+        "rmse": 0.6044732518461732,
+        "bias_actual_minus_predicted": -0.04865152026745196
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 67.97766649395635,
+      "p10": 68.23129230245026,
+      "p50": 68.96210808671721,
+      "p90": 69.77470381913737,
+      "p95": 69.96623533169873
+    },
+    "p05_p95_proxy_coverage": 0.876750700280112,
+    "coverage_slice": "small_absolute_x5",
+    "diagnostics": {
+      "outside_training_range": [],
+      "missing_test_features": [
+        "x7"
+      ],
+      "matching_train_rows_for_each_test_category": {}
+    },
+    "candidates": {
+      "variance_weighted_missing_proxy": {
+        "prediction": 69.02249771779869,
+        "validation": {
+          "random_holdout": {
+            "n": 6000,
+            "mae": 4.490076983351428,
+            "rmse": 7.1066234516251745,
+            "bias_actual_minus_predicted": 0.04201472421001821
+          },
+          "small_absolute_x5": {
+            "n": 713,
+            "mae": 0.4771174956350428,
+            "rmse": 0.6044732518461732,
+            "bias_actual_minus_predicted": -0.04865152026745196
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 24000,
+            "n": 6000,
+            "mae": 4.490076983351428,
+            "rmse": 7.1066234516251745,
+            "bias_actual_minus_predicted": 0.04201472421001821
+          }
+        ]
+      },
+      "unweighted_missing_proxy": {
+        "prediction": 69.06354333328842,
+        "validation": {
+          "random_holdout": {
+            "n": 6000,
+            "mae": 4.492700308648169,
+            "rmse": 7.106596396638244,
+            "bias_actual_minus_predicted": -0.029961750794779998
+          },
+          "small_absolute_x5": {
+            "n": 713,
+            "mae": 0.48745911571703693,
+            "rmse": 0.6191126980941222,
+            "bias_actual_minus_predicted": -0.1252403889122986
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 24000,
+            "n": 6000,
+            "mae": 4.492700308648169,
+            "rmse": 7.106596396638244,
+            "bias_actual_minus_predicted": -0.029961750794779998
+          }
+        ]
+      },
+      "linear_available_clues": {
+        "prediction": 68.35692937885203,
+        "validation": {
+          "random_holdout": {
+            "n": 6000,
+            "mae": 5.440552302977516,
+            "rmse": 7.7110368212250835,
+            "bias_actual_minus_predicted": -0.05875846138986035
+          },
+          "small_absolute_x5": {
+            "n": 713,
+            "mae": 2.721941552564972,
+            "rmse": 3.123317939996152,
+            "bias_actual_minus_predicted": -0.009287641939663515
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 24000,
+            "n": 6000,
+            "mae": 5.440552302977516,
+            "rmse": 7.7110368212250835,
+            "bias_actual_minus_predicted": -0.05875846138986035
+          }
+        ]
+      }
+    },
+    "notes": "Test x7 is missing. The model uses clues available at prediction time. The test x5 is near zero, where the available-clue regression has much smaller residuals."
+  },
+  "5": {
+    "stock": 5,
+    "model": "sector_specific_x1_slope",
+    "training_rows": 50000,
+    "prediction": 137.65211177018853,
+    "primary_validation_slice": "test_sector",
+    "validation": {
+      "five_fold": {
+        "n": 50000,
+        "mae": 2.9604363156820077,
+        "rmse": 3.761090450593803,
+        "bias_actual_minus_predicted": 0.0003149542609942409
+      },
+      "test_sector": {
+        "n": 38,
+        "mae": 2.498008816624357,
+        "rmse": 3.0824429068145696,
+        "bias_actual_minus_predicted": 0.0813722182682467
+      },
+      "missing_x3": {
+        "n": 8506,
+        "mae": 3.735532935976875,
+        "rmse": 4.811166881762466,
+        "bias_actual_minus_predicted": 0.0007089724621097823
+      },
+      "test_sector_and_missing_x3": {
+        "n": 5,
+        "mae": 1.5466823114884733,
+        "rmse": 1.9457271487719134,
+        "bias_actual_minus_predicted": 0.614231016077747
+      },
+      "test_sector_exchange_and_missing_x3": {
+        "n": 2,
+        "mae": 1.9446416775196838,
+        "rmse": 2.5150112179309003,
+        "bias_actual_minus_predicted": 1.5948824948477238
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 132.21925389440267,
+      "p10": 133.11235434850786,
+      "p50": 137.56722702193008,
+      "p90": 141.41763671169355,
+      "p95": 142.81880338850755
+    },
+    "p05_p95_proxy_coverage": null,
+    "coverage_slice": "test_sector",
+    "diagnostics": {
+      "outside_training_range": [],
+      "missing_test_features": [
+        "x3"
+      ],
+      "matching_train_rows_for_each_test_category": {
+        "sector": 38,
+        "exchange": 17433
+      }
+    },
+    "candidates": {
+      "sector_specific_x1_slope": {
+        "prediction": 137.65211177018853,
+        "validation": {
+          "five_fold": {
+            "n": 50000,
+            "mae": 2.9604363156820077,
+            "rmse": 3.761090450593803,
+            "bias_actual_minus_predicted": 0.0003149542609942409
+          },
+          "test_sector": {
+            "n": 38,
+            "mae": 2.498008816624357,
+            "rmse": 3.0824429068145696,
+            "bias_actual_minus_predicted": 0.0813722182682467
+          },
+          "missing_x3": {
+            "n": 8506,
+            "mae": 3.735532935976875,
+            "rmse": 4.811166881762466,
+            "bias_actual_minus_predicted": 0.0007089724621097823
+          },
+          "test_sector_and_missing_x3": {
+            "n": 5,
+            "mae": 1.5466823114884733,
+            "rmse": 1.9457271487719134,
+            "bias_actual_minus_predicted": 0.614231016077747
+          },
+          "test_sector_exchange_and_missing_x3": {
+            "n": 2,
+            "mae": 1.9446416775196838,
+            "rmse": 2.5150112179309003,
+            "bias_actual_minus_predicted": 1.5948824948477238
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9722878037928204,
+            "rmse": 3.7831247467754663,
+            "bias_actual_minus_predicted": 0.013449286235357016
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.952172891780135,
+            "rmse": 3.7614845078774226,
+            "bias_actual_minus_predicted": 0.08204998447154414
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.973023691621229,
+            "rmse": 3.7746272520266984,
+            "bias_actual_minus_predicted": -0.02240776425833769
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9536618975690634,
+            "rmse": 3.752495361362788,
+            "bias_actual_minus_predicted": 0.012084336886436208
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9510352936467874,
+            "rmse": 3.733520591382994,
+            "bias_actual_minus_predicted": -0.08360107203002849
+          }
+        ]
+      },
+      "categorical_additive": {
+        "prediction": 168.13339811687558,
+        "validation": {
+          "five_fold": {
+            "n": 50000,
+            "mae": 5.149874269061597,
+            "rmse": 6.876709552407416,
+            "bias_actual_minus_predicted": 0.0002861405325287251
+          },
+          "test_sector": {
+            "n": 38,
+            "mae": 14.080223656045485,
+            "rmse": 18.051804080359144,
+            "bias_actual_minus_predicted": -0.02049667048575356
+          },
+          "missing_x3": {
+            "n": 8506,
+            "mae": 5.720615163696143,
+            "rmse": 7.544213952767586,
+            "bias_actual_minus_predicted": 0.0011269960108974205
+          },
+          "test_sector_and_missing_x3": {
+            "n": 5,
+            "mae": 8.291511052209433,
+            "rmse": 9.522144482199284,
+            "bias_actual_minus_predicted": 0.8532902610885003
+          },
+          "test_sector_exchange_and_missing_x3": {
+            "n": 2,
+            "mae": 7.9280010385251956,
+            "rmse": 9.303284718243443,
+            "bias_actual_minus_predicted": -7.9280010385251956
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 5.13506844823619,
+            "rmse": 6.810577420929086,
+            "bias_actual_minus_predicted": -0.11967769693968003
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 5.15891460628234,
+            "rmse": 6.922567135968783,
+            "bias_actual_minus_predicted": 0.15864162719474828
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 5.180837164823879,
+            "rmse": 6.934809522345834,
+            "bias_actual_minus_predicted": -0.022116480178849172
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 5.206953384891436,
+            "rmse": 6.916744482934,
+            "bias_actual_minus_predicted": 0.050046957958068364
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 5.067597741074139,
+            "rmse": 6.797560844080507,
+            "bias_actual_minus_predicted": -0.06546370537164384
+          }
+        ]
+      },
+      "sector_specific_all_slopes": {
+        "prediction": 137.91814599723392,
+        "validation": {
+          "five_fold": {
+            "n": 50000,
+            "mae": 2.96218339883526,
+            "rmse": 3.76335984612892,
+            "bias_actual_minus_predicted": 0.0004308253177905249
+          },
+          "test_sector": {
+            "n": 38,
+            "mae": 2.937338967321086,
+            "rmse": 3.3724684163084118,
+            "bias_actual_minus_predicted": -0.013431912556130948
+          },
+          "missing_x3": {
+            "n": 8506,
+            "mae": 3.7397995374451583,
+            "rmse": 4.815420692705804,
+            "bias_actual_minus_predicted": 0.0011160471078745828
+          },
+          "test_sector_and_missing_x3": {
+            "n": 5,
+            "mae": 3.0842989458954606,
+            "rmse": 3.402887876393723,
+            "bias_actual_minus_predicted": -0.314804033119907
+          },
+          "test_sector_exchange_and_missing_x3": {
+            "n": 2,
+            "mae": 3.9191186754385967,
+            "rmse": 4.139702870286096,
+            "bias_actual_minus_predicted": 1.33328491406877
+          }
+        },
+        "folds": [
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9737036027799757,
+            "rmse": 3.7861684735010184,
+            "bias_actual_minus_predicted": 0.012951291650247387
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9522348047590175,
+            "rmse": 3.7621829669423925,
+            "bias_actual_minus_predicted": 0.08146043643900142
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9767213521138247,
+            "rmse": 3.7800030714206687,
+            "bias_actual_minus_predicted": -0.02109656331604793
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.9558341668683283,
+            "rmse": 3.753821504855226,
+            "bias_actual_minus_predicted": 0.011033330980227173
+          },
+          {
+            "slice": "five_fold",
+            "train_rows": 40000,
+            "n": 10000,
+            "mae": 2.952423067655154,
+            "rmse": 3.7343935465520657,
+            "bias_actual_minus_predicted": -0.08219436916447541
+          }
+        ]
+      }
+    },
+    "notes": "The x1 slope varies by sector. S10 has 38 observations, five with x3 missing and two also on NYSE. The interval uses the full S10 out-of-fold residuals."
+  },
+  "6": {
+    "stock": 6,
+    "model": "quadratic_x3",
+    "training_rows": 25000,
+    "prediction": 905.7016950905008,
+    "primary_validation_slice": "inner_gap_edges",
+    "validation": {
+      "inner_gap_edges": {
+        "n": 6251,
+        "mae": 4.7215935288568,
+        "rmse": 5.9370795321772665,
+        "bias_actual_minus_predicted": 0.1108195115282742
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 896.2491958714152,
+      "p10": 898.296492423569,
+      "p50": 905.7591260075689,
+      "p90": 913.4927255713183,
+      "p95": 915.7626019784628
+    },
+    "p05_p95_proxy_coverage": 0.9014715291106846,
+    "coverage_slice": "inner_gap_edges",
+    "diagnostics": {
+      "outside_training_range": [],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {},
+      "x3_gap": [
+        9.9997,
+        34.0004
+      ]
+    },
+    "candidates": {
+      "quadratic_x3": {
+        "prediction": 905.7016950905008,
+        "validation": {
+          "inner_gap_edges": {
+            "n": 6251,
+            "mae": 4.7215935288568,
+            "rmse": 5.9370795321772665,
+            "bias_actual_minus_predicted": 0.1108195115282742
+          }
+        },
+        "folds": [
+          {
+            "slice": "inner_gap_edges",
+            "train_rows": 18749,
+            "n": 6251,
+            "mae": 4.7215935288568,
+            "rmse": 5.9370795321772665,
+            "bias_actual_minus_predicted": 0.1108195115282742
+          }
+        ]
+      },
+      "cubic_x3": {
+        "prediction": 905.7278637372239,
+        "validation": {
+          "inner_gap_edges": {
+            "n": 6251,
+            "mae": 4.720520399900174,
+            "rmse": 5.934859689425284,
+            "bias_actual_minus_predicted": 0.10967198368714301
+          }
+        },
+        "folds": [
+          {
+            "slice": "inner_gap_edges",
+            "train_rows": 18749,
+            "n": 6251,
+            "mae": 4.720520399900174,
+            "rmse": 5.934859689425284,
+            "bias_actual_minus_predicted": 0.10967198368714301
+          }
+        ]
+      },
+      "boosted_trees": {
+        "prediction": 686.5390447864477,
+        "validation": {
+          "inner_gap_edges": {
+            "n": 6251,
+            "mae": 41.76804339082564,
+            "rmse": 49.37130292952409,
+            "bias_actual_minus_predicted": 40.20861477623955
+          }
+        },
+        "folds": [
+          {
+            "slice": "inner_gap_edges",
+            "train_rows": 18749,
+            "n": 6251,
+            "mae": 41.76804339082564,
+            "rmse": 49.37130292952409,
+            "bias_actual_minus_predicted": 40.20861477623955
+          }
+        ]
+      }
+    },
+    "notes": "Test x3 lies inside the unobserved interval between roughly 10 and 34. The forecast assumes the fitted quadratic continues across that gap. Validation at the inner edges tests closer points. The tree forecast in the stress range illustrates sensitivity to the curvature assumption.",
+    "structural_stress_scenarios": {
+      "low": 677.086545567362,
+      "high": 915.7887706251859
+    }
+  },
+  "7": {
+    "stock": 7,
+    "model": "central_sine_plus_empirical_tail",
+    "training_rows": 30000,
+    "prediction": 173.0549075954353,
+    "primary_validation_slice": "central_price_regime",
+    "validation": {
+      "random_holdout": {
+        "n": 6000,
+        "mae": 226.86163413392728,
+        "rmse": 812.5143921215457,
+        "bias_actual_minus_predicted": -0.07531470930242266
+      },
+      "central_price_regime": {
+        "n": 5878,
+        "mae": 2.7001106956008467,
+        "rmse": 4.104320757252458,
+        "bias_actual_minus_predicted": 0.027352707061690018
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 51.58919712016762,
+      "p10": 53.23876562608833,
+      "p50": 57.29561629368779,
+      "p90": 61.69932988516277,
+      "p95": 64.56626692303873
+    },
+    "p05_p95_proxy_coverage": 0.8989452194624021,
+    "coverage_slice": "conditional_on_central_regime",
+    "diagnostics": {
+      "outside_training_range": [],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {}
+    },
+    "candidates": {
+      "central_sine_plus_empirical_tail": {
+        "prediction": 173.0549075954353,
+        "validation": {
+          "random_holdout": {
+            "n": 6000,
+            "mae": 226.86163413392728,
+            "rmse": 812.5143921215457,
+            "bias_actual_minus_predicted": -0.07531470930242266
+          },
+          "central_price_regime": {
+            "n": 5878,
+            "mae": 2.7001106956008467,
+            "rmse": 4.104320757252458,
+            "bias_actual_minus_predicted": 0.027352707061690018
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 24000,
+            "n": 6000,
+            "mae": 226.86163413392728,
+            "rmse": 812.5143921215457,
+            "bias_actual_minus_predicted": -0.07531470930242266
+          }
+        ]
+      },
+      "central_linear_plus_empirical_tail": {
+        "prediction": 172.5626931078761,
+        "validation": {
+          "random_holdout": {
+            "n": 6000,
+            "mae": 226.87391368989756,
+            "rmse": 812.5243400524397,
+            "bias_actual_minus_predicted": -0.08755671228725714
+          },
+          "central_price_regime": {
+            "n": 5878,
+            "mae": 2.86717785270776,
+            "rmse": 4.240509270047522,
+            "bias_actual_minus_predicted": 0.014576061837993362
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 24000,
+            "n": 6000,
+            "mae": 226.87391368989756,
+            "rmse": 812.5243400524397,
+            "bias_actual_minus_predicted": -0.08755671228725714
+          }
+        ]
+      }
+    },
+    "notes": "The point forecast is the mean of the two-regime mixture. The central forecast describes the ordinary-price regime. The model uses the training tail frequency at the test row. Even a 90% interval can miss this rare, high-price regime.",
+    "tail_mixture": {
+      "central_prediction": 57.21970081543059,
+      "tail_probability": 0.020433333333333335,
+      "tail_mean": 5726.153148450245,
+      "tail_p95": 7071.146000000001,
+      "logistic_tail_detection_oof_auc": 0.510065791873103
+    }
+  },
+  "8": {
+    "stock": 8,
+    "model": "joined_targeted_interaction",
+    "training_rows": 14400,
+    "prediction": 146.6960828821251,
+    "primary_validation_slice": "large_signed_interaction",
+    "validation": {
+      "large_signed_interaction": {
+        "n": 1440,
+        "mae": 4.100825185596775,
+        "rmse": 5.149114443675482,
+        "bias_actual_minus_predicted": 0.261932732230956
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 138.53521329660424,
+      "p10": 140.62260185187506,
+      "p50": 146.91820402357217,
+      "p90": 153.25283731319547,
+      "p95": 155.32262314007835
+    },
+    "p05_p95_proxy_coverage": 0.8958333333333334,
+    "coverage_slice": "large_signed_interaction",
+    "diagnostics": {
+      "outside_training_range": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12"
+      ],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {},
+      "x2_times_x3": {
+        "train_max": 6.8727440600000005,
+        "test": 23.56512846
+      }
+    },
+    "candidates": {
+      "joined_targeted_interaction": {
+        "prediction": 146.6960828821251,
+        "validation": {
+          "large_signed_interaction": {
+            "n": 1440,
+            "mae": 4.100825185596775,
+            "rmse": 5.149114443675482,
+            "bias_actual_minus_predicted": 0.261932732230956
+          }
+        },
+        "folds": [
+          {
+            "slice": "large_signed_interaction",
+            "train_rows": 12960,
+            "n": 1440,
+            "mae": 4.100825185596775,
+            "rmse": 5.149114443675482,
+            "bias_actual_minus_predicted": 0.261932732230956
+          }
+        ]
+      },
+      "joined_linear": {
+        "prediction": 111.29652795694079,
+        "validation": {
+          "large_signed_interaction": {
+            "n": 1440,
+            "mae": 4.982050194197553,
+            "rmse": 6.183353884214955,
+            "bias_actual_minus_predicted": 3.246848158050906
+          }
+        },
+        "folds": [
+          {
+            "slice": "large_signed_interaction",
+            "train_rows": 12960,
+            "n": 1440,
+            "mae": 4.982050194197553,
+            "rmse": 6.183353884214955,
+            "bias_actual_minus_predicted": 3.246848158050906
+          }
+        ]
+      },
+      "unjoined_targeted_interaction": {
+        "prediction": 129.0723150893522,
+        "validation": {
+          "large_signed_interaction": {
+            "n": 1440,
+            "mae": 8.809898737597736,
+            "rmse": 10.980682774643784,
+            "bias_actual_minus_predicted": 0.28668685284216283
+          }
+        },
+        "folds": [
+          {
+            "slice": "large_signed_interaction",
+            "train_rows": 12960,
+            "n": 1440,
+            "mae": 8.809898737597736,
+            "rmse": 10.980682774643784,
+            "bias_actual_minus_predicted": 0.28668685284216283
+          }
+        ]
+      }
+    },
+    "notes": "Joined 14,400 training rows and the test row to the export. All 12 numbered test clues exceed their training ranges. Validation on large positive x2*x3 is a proxy for the model's dominant extrapolation. The stress range includes the joined linear ablation.",
+    "structural_stress_scenarios": {
+      "low": 103.13565837141994,
+      "high": 155.32262314007835
+    }
+  },
+  "9": {
+    "stock": 9,
+    "model": "weekday_drift_and_level_shift",
+    "training_rows": 60000,
+    "prediction": 162.86175791394146,
+    "primary_validation_slice": "75_to_89_days_ahead",
+    "validation": {
+      "75_to_89_days_ahead": {
+        "n": 6179,
+        "mae": 3.1032112237268503,
+        "rmse": 3.895690142754186,
+        "bias_actual_minus_predicted": 1.6234920949677998
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 158.8437082988695,
+      "p10": 159.9526554460463,
+      "p50": 164.40975261742554,
+      "p90": 169.11133991785235,
+      "p95": 170.34148516957885
+    },
+    "p05_p95_proxy_coverage": 0.9042071197411004,
+    "coverage_slice": "75_to_89_days_ahead",
+    "diagnostics": {
+      "outside_training_range": [
+        "day"
+      ],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {},
+      "test_horizon_days": 91,
+      "detected_change_day": 600
+    },
+    "candidates": {
+      "weekday_drift_and_level_shift": {
+        "prediction": 162.86175791394146,
+        "validation": {
+          "75_to_89_days_ahead": {
+            "n": 6179,
+            "mae": 3.1032112237268503,
+            "rmse": 3.895690142754186,
+            "bias_actual_minus_predicted": 1.6234920949677998
+          }
+        },
+        "folds": [
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 22349,
+            "n": 1265,
+            "mae": 2.4169892038766783,
+            "rmse": 3.0231478162538177,
+            "bias_actual_minus_predicted": 0.0948178984295143,
+            "competition_row_prediction": 159.32308120956694,
+            "last_training_day": 270,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 36309,
+            "n": 1191,
+            "mae": 2.399055347190329,
+            "rmse": 2.9794958114500227,
+            "bias_actual_minus_predicted": 0.2156144585971555,
+            "competition_row_prediction": 158.97702595194465,
+            "last_training_day": 440,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 45190,
+            "n": 1246,
+            "mae": 4.257937185115392,
+            "rmse": 5.040610868862854,
+            "bias_actual_minus_predicted": 4.018550080043303,
+            "competition_row_prediction": 158.93687071139416,
+            "last_training_day": 550,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 47583,
+            "n": 1196,
+            "mae": 4.192133785961126,
+            "rmse": 4.951203789788193,
+            "bias_actual_minus_predicted": 3.9719847936722243,
+            "competition_row_prediction": 158.8965120939646,
+            "last_training_day": 579,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 52675,
+            "n": 1281,
+            "mae": 2.295701912050933,
+            "rmse": 2.885172602733389,
+            "bias_actual_minus_predicted": -0.08024279458427078,
+            "competition_row_prediction": 162.9290882012246,
+            "last_training_day": 640,
+            "detected_change_day": 600
+          }
+        ]
+      },
+      "weekday_drift": {
+        "prediction": 162.04518922664323,
+        "validation": {
+          "75_to_89_days_ahead": {
+            "n": 6179,
+            "mae": 3.3099062518567184,
+            "rmse": 4.090811120008084,
+            "bias_actual_minus_predicted": 2.2077495287331423
+          }
+        },
+        "folds": [
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 22349,
+            "n": 1265,
+            "mae": 2.4169892038766783,
+            "rmse": 3.0231478162538177,
+            "bias_actual_minus_predicted": 0.0948178984295143,
+            "competition_row_prediction": 159.32308120956694,
+            "last_training_day": 270,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 36309,
+            "n": 1191,
+            "mae": 2.399055347190329,
+            "rmse": 2.9794958114500227,
+            "bias_actual_minus_predicted": 0.2156144585971555,
+            "competition_row_prediction": 158.97702595194465,
+            "last_training_day": 440,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 45190,
+            "n": 1246,
+            "mae": 4.257937185115392,
+            "rmse": 5.040610868862854,
+            "bias_actual_minus_predicted": 4.018550080043303,
+            "competition_row_prediction": 158.93687071139416,
+            "last_training_day": 550,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 47583,
+            "n": 1196,
+            "mae": 4.192133785961126,
+            "rmse": 4.951203789788193,
+            "bias_actual_minus_predicted": 3.9719847936722243,
+            "competition_row_prediction": 158.8965120939646,
+            "last_training_day": 579,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 52675,
+            "n": 1281,
+            "mae": 3.2927109509380927,
+            "rmse": 3.980070609537738,
+            "bias_actual_minus_predicted": 2.737966950330681,
+            "competition_row_prediction": 160.50824339191635,
+            "last_training_day": 640,
+            "detected_change_day": null
+          }
+        ]
+      },
+      "fixed_coefficient_time_trend": {
+        "prediction": 154.73555630737383,
+        "validation": {
+          "75_to_89_days_ahead": {
+            "n": 6179,
+            "mae": 4.448272169771839,
+            "rmse": 5.587636353407645,
+            "bias_actual_minus_predicted": 2.7153735709951423
+          }
+        },
+        "folds": [
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 22349,
+            "n": 1265,
+            "mae": 3.184533502122536,
+            "rmse": 4.018825136665188,
+            "bias_actual_minus_predicted": 0.23783103412605636,
+            "competition_row_prediction": 147.93445179829837,
+            "last_training_day": 270,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 36309,
+            "n": 1191,
+            "mae": 3.4267167075100695,
+            "rmse": 4.309362383797425,
+            "bias_actual_minus_predicted": 0.5435168594642514,
+            "competition_row_prediction": 149.25379043730518,
+            "last_training_day": 440,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 45190,
+            "n": 1246,
+            "mae": 5.515369849194999,
+            "rmse": 6.694676781784708,
+            "bias_actual_minus_predicted": 4.779344747517811,
+            "competition_row_prediction": 150.31964110813965,
+            "last_training_day": 550,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 47583,
+            "n": 1196,
+            "mae": 5.313256196994464,
+            "rmse": 6.487364012840815,
+            "bias_actual_minus_predicted": 4.448321209429602,
+            "competition_row_prediction": 150.52269152499807,
+            "last_training_day": 579,
+            "detected_change_day": null
+          },
+          {
+            "slice": "75_to_89_days_ahead",
+            "train_rows": 52675,
+            "n": 1281,
+            "mae": 4.800479324346867,
+            "rmse": 5.87346334078943,
+            "bias_actual_minus_predicted": 3.5557008083548816,
+            "competition_row_prediction": 152.52878956467217,
+            "last_training_day": 640,
+            "detected_change_day": null
+          }
+        ]
+      }
+    },
+    "notes": "The test day is 91 days ahead of training. The model uses day-of-week effects, an x2 slope that varies with time, and a level shift detected using only training days in each fold.",
+    "structural_stress_scenarios": {
+      "low": 150.71750669230187,
+      "high": 170.34148516957885
+    }
+  },
+  "10": {
+    "stock": 10,
+    "model": "mlp_with_prefix",
+    "training_rows": 120000,
+    "prediction": 562.3239891133725,
+    "primary_validation_slice": "test_prefix_and_mode",
+    "validation": {
+      "random_holdout": {
+        "n": 24000,
+        "mae": 8.856815377791005,
+        "rmse": 10.69005120350541,
+        "bias_actual_minus_predicted": 0.7096987984464834
+      },
+      "test_prefix_and_mode": {
+        "n": 919,
+        "mae": 8.988745070409596,
+        "rmse": 10.876276438044275,
+        "bias_actual_minus_predicted": 0.7044165128846251
+      }
+    },
+    "empirical_quantiles": {
+      "p05": 545.5357603873522,
+      "p10": 548.5919374808248,
+      "p50": 563.0298286894141,
+      "p90": 576.6009873015948,
+      "p95": 579.946751978132
+    },
+    "p05_p95_proxy_coverage": 0.8847826086956522,
+    "coverage_slice": "test_prefix_and_mode",
+    "diagnostics": {
+      "outside_training_range": [],
+      "missing_test_features": [],
+      "matching_train_rows_for_each_test_category": {
+        "ticker": 0,
+        "mode": 41930
+      },
+      "test_ticker_prefix": "WXM",
+      "matching_train_rows_for_test_prefix_and_mode": 4558
+    },
+    "candidates": {
+      "mlp_with_prefix": {
+        "prediction": 562.3239891133725,
+        "validation": {
+          "random_holdout": {
+            "n": 24000,
+            "mae": 8.856815377791005,
+            "rmse": 10.69005120350541,
+            "bias_actual_minus_predicted": 0.7096987984464834
+          },
+          "test_prefix_and_mode": {
+            "n": 919,
+            "mae": 8.988745070409596,
+            "rmse": 10.876276438044275,
+            "bias_actual_minus_predicted": 0.7044165128846251
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 96000,
+            "n": 24000,
+            "mae": 8.856815377791005,
+            "rmse": 10.69005120350541,
+            "bias_actual_minus_predicted": 0.7096987984464834
+          }
+        ]
+      },
+      "quadratic_mode_slopes": {
+        "prediction": 536.2388364774322,
+        "validation": {
+          "random_holdout": {
+            "n": 24000,
+            "mae": 14.82836702006717,
+            "rmse": 19.162437283787174,
+            "bias_actual_minus_predicted": -0.054774609063251926
+          },
+          "test_prefix_and_mode": {
+            "n": 919,
+            "mae": 15.130169634506327,
+            "rmse": 20.103250040993785,
+            "bias_actual_minus_predicted": 0.5781987086039799
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 96000,
+            "n": 24000,
+            "mae": 14.82836702006717,
+            "rmse": 19.162437283787174,
+            "bias_actual_minus_predicted": -0.054774609063251926
+          }
+        ]
+      },
+      "quadratic_mode_slopes_with_x25": {
+        "prediction": 536.0666236903762,
+        "validation": {
+          "random_holdout": {
+            "n": 24000,
+            "mae": 14.832281163071356,
+            "rmse": 19.16733790362768,
+            "bias_actual_minus_predicted": -0.054891401711056075
+          },
+          "test_prefix_and_mode": {
+            "n": 919,
+            "mae": 15.124193837375971,
+            "rmse": 20.10381945926814,
+            "bias_actual_minus_predicted": 0.5884420421255813
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 96000,
+            "n": 24000,
+            "mae": 14.832281163071356,
+            "rmse": 19.16733790362768,
+            "bias_actual_minus_predicted": -0.054891401711056075
+          }
+        ]
+      },
+      "linear_with_prefix": {
+        "prediction": 562.1812807053477,
+        "validation": {
+          "random_holdout": {
+            "n": 24000,
+            "mae": 19.988569932718015,
+            "rmse": 25.78840284111525,
+            "bias_actual_minus_predicted": -0.013318210460409716
+          },
+          "test_prefix_and_mode": {
+            "n": 919,
+            "mae": 21.0191140146509,
+            "rmse": 26.60093686676551,
+            "bias_actual_minus_predicted": 0.6957153779897622
+          }
+        },
+        "folds": [
+          {
+            "slice": "random_holdout",
+            "train_rows": 96000,
+            "n": 24000,
+            "mae": 19.988569932718015,
+            "rmse": 25.78840284111525,
+            "bias_actual_minus_predicted": -0.013318210460409716
+          }
+        ]
+      }
+    },
+    "notes": "The exact ticker is unseen. Its prefix and mode are both supported. The MLP uses the ticker prefix, mode and tier, and drops near-duplicate x23. A matched quadratic comparison tests x25."
+  }
+}
